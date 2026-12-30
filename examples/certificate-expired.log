@@ -1,0 +1,4 @@
+2026-12-30T07:40:12 WARN  TLS handshake failures increasing for demo.example.invalid
+2026-12-30T07:41:03 ERROR Certificate expired for demo.example.invalid; clients report untrusted certificate
+2026-12-30T07:41:04 ERROR SSL thumbprint presented by endpoint does not match the renewed certificate
+2026-12-30T07:42:00 INFO  Synthetic demo log generated for Ops Runbook Agent. No production data.

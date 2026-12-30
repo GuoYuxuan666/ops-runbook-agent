@@ -1,0 +1,6 @@
+2026-12-30T09:14:02 INFO  Health check started for demo-portal
+2026-12-30T09:14:05 WARN  IIS worker process w3wp.exe exited unexpectedly (application pool: DemoPortalPool)
+2026-12-30T09:14:06 ERROR HTTP 503 Service Unavailable returned to client 203.0.113.24
+2026-12-30T09:14:07 ERROR Application pool DemoPortalPool was disabled by rapid-fail protection after repeated failures
+2026-12-30T09:14:09 ERROR WAS event: application pool stopped; service unavailable for demo-portal
+2026-12-30T09:15:01 INFO  Synthetic demo log generated for Ops Runbook Agent. No production data.

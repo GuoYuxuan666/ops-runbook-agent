@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="1600" height="900" fill="#0a0e18"/>
+  <rect width="1600" height="10" fill="#38bdf8"/>
+  <text x="80" y="128" font-size="72" font-weight="700" fill="#f1f5f9">Ops Runbook Agent</text>
+  <text x="82" y="182" font-size="34" fill="#94a3b8">Read-only incident triage for IT operations logs</text>
+  <rect x="80" y="240" width="1440" height="520" rx="24" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+  <circle cx="122" cy="281" r="11" fill="#f87171"/>
+  <circle cx="160" cy="281" r="11" fill="#fbbf24"/>
+  <circle cx="198" cy="281" r="11" fill="#34d399"/>
+  <text x="230" y="290" font-size="24" fill="#64748b" font-family="Consolas, monospace">demo — synthetic IIS 503 log</text>
+  <g font-size="30" font-family="Consolas, monospace">
+    <text x="128" y="356" fill="#7dd3fc" font-weight="700">$ python -m ops_runbook_agent analyze examples/iis-503.log</text>
+    <text x="128" y="448" fill="#e2e8f0">Category   iis_app_pool        Severity   high</text>
+    <text x="128" y="494" fill="#e2e8f0">Evidence   HTTP 503 ... client [IP]  (redacted)</text>
+    <text x="128" y="540" fill="#e2e8f0">Cause      App pool disabled by rapid-fail protection</text>
+    <text x="128" y="586" fill="#e2e8f0">Checks     Pool state -&gt; Event Viewer -&gt; crash dumps</text>
+    <text x="128" y="632" fill="#e2e8f0">Rollback   Restore previous build if deploy-related</text>
+    <text x="128" y="724" fill="#34d399" font-weight="700">Human approval required before any change: YES</text>
+  </g>
+  <text x="80" y="838" font-size="34" font-weight="700" fill="#38bdf8">No auto-fixes.  Evidence first.  Human approval first.</text>
+  <text x="1330" y="838" font-size="28" fill="#64748b">by Ian Guo</text>
+</svg>

@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ops-runbook-agent"
+version = "0.1.0"
+description = "Read-only incident triage from operations logs, with optional Grok analysis over redacted evidence."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ian Guo" }]
+keywords = ["ai-agent", "it-operations", "runbook", "incident-triage", "grok"]
+
+[project.scripts]
+ops-runbook-agent = "ops_runbook_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ops_runbook_agent = ["data/*.json"]

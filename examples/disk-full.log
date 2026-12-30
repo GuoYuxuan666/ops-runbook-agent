@@ -1,0 +1,4 @@
+2026-12-30T08:20:00 WARN  Volume D: free space below 2 percent on demo-server
+2026-12-30T08:24:31 ERROR Disk full: no space left on device while writing application log
+2026-12-30T08:24:32 ERROR Insufficient disk space; volume is full (0 bytes free)
+2026-12-30T08:25:00 INFO  Synthetic demo log generated for Ops Runbook Agent. No production data.
